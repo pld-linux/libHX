@@ -5,13 +5,13 @@
 Summary:	Useful collection of routines for C and C++ programming
 Summary(pl.UTF-8):	Przydatny zbiór funkcji do programowania w C i C++
 Name:		libHX
-Version:	4.28
+Version:	5.6
 Release:	1
 License:	LGPL v2.1+
 Group:		Libraries
 #Source0Download: https://inai.de/files/libhx/?C=M;O=D
 Source0:	https://inai.de/files/libhx/%{name}-%{version}.tar.zst
-# Source0-md5:	237e61be75e386ece852fa08354ba0c9
+# Source0-md5:	9572d3b48cde84901f3bc5fce84736b3
 URL:		https://inai.de/projects/libhx/
 BuildRequires:	autoconf >= 2.50
 BuildRequires:	automake
@@ -108,7 +108,7 @@ rm -rf $RPM_BUILD_ROOT
 %defattr(644,root,root,755)
 %doc COPYING doc/changelog.rst
 %{_libdir}/libHX.so.*.*.*
-%ghost %{_libdir}/libHX.so.32
+%ghost %{_libdir}/libHX.so.43
 
 %files devel
 %defattr(644,root,root,755)
