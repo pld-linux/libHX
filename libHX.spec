@@ -54,8 +54,8 @@ Biblioteka J. Engelha ogólnego przeznaczenia, obejmująca:
 Summary:	libHX header files
 Summary(pl.UTF-8):	Pliki nagłówkowe libHX
 Group:		Development/Libraries
-Requires:	%{name} = %{version}-%{release}
-Requires:	libstdc++-devel >= 6:7
+Requires:	%{name}%{?_isa} = %{version}-%{release}
+Requires:	libstdc++-devel%{?_isa} >= 6:7
 
 %description devel
 libHX header files.
@@ -67,7 +67,7 @@ Pliki nagłówkowe libHX.
 Summary:	libHX static library
 Summary(pl.UTF-8):	Statyczna biblioteka libHX
 Group:		Development/Libraries
-Requires:	%{name}-devel = %{version}-%{release}
+Requires:	%{name}-devel%{?_isa} = %{version}-%{release}
 
 %description static
 libHX static library.
